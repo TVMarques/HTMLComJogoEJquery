@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="index.css">
+
+    <!--##JQury: CDN Google-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script>
+        //verifica se a página ainda foi carregada
+        $(document).ready(function(){
+            $("#cor1").click(function(){// o elemento com o id # cor1 ao ser clicado altera o background-color do body.
+                $("body").css("background-color", "blue");
+            });
+
+            $("#cor2").click(function(){
+                $("body").css("background-color", "#ff9955");
+            });
+
+            $("#cor3").dblclick(function(){
+                $("body").css("background-color", "red");
+            });
+        
+            //ocultar e exibir imagens
+            $("#ocultar").click(function(){
+                $("#figura").hide();
+            });
+
+            $("#mostrar").click(function(){
+                $("#figura").show();
+            });
+
+            $("#figura").click(function(){
+                $("#figura").hide();
+            });
+
+
+            //Alterando o texto
+            $("#panico").click(function(){
+                $("#texto").html("<h1>Resultado importante das vendas da empresa</h1>");
+            });
+
+            $("#panico").dblclick(function(){
+                $("#texto").html("Vamos jogar video game durante o expediente");
+            });
+
+            //Colocando Número
+            $("#campo").keypress(function(){
+                window.alert("Número Digitado com Sucesso !!!")//Alerta do navegador
+            })
+
+            //Formulário
+            $("#formulario").submit(function(){
+                window.alert("Obrigado por falar com a gente");
+            })
+
+            //Formulario para aparecer o que fazer quando o usuário colocar o foco no espaço
+            $(".seu_nome").focus(function(){
+                $(".h3").html("Digite seu primeiro nome");
+            });
+
+            $(".seu_telefone").focus(function(){
+                $(".h3").html("Digite seu telefone");
+            });
+        });
+    </script>
+
+    <title>JQuery</title>
+</head>
+<body>
+    
+    <main role="main">
+        <section id="caixa" class="area">
+            <p class="h4">Mudar cor da página</p>
+            <p>$("elemento")<b>.css</b>("propriedade","valor")</p>
+            <div class="row justify-content-between">
+                <button id="cor1" class="btn btn-primary col-3">Cor 1</button>
+                <button id="cor2" class="btn btn-primary col-3">Cor 2</button>
+                <button id="cor3" class="btn btn-primary col-3">Cor 3</button>
+            </div>
+        </section>
+
+        <section>
+            <p class="h4">Ocultar e exibir a imagem</p>
+            <p>$("elemento")<b>.hide()</b></p>
+            <p>$("elemento")<b>.show()</b></p>
+            <div class="row justify-content-between">
+                <button id="ocultar" class="col-4 btn-primary">Ocultar</button>
+                <button id="mostrar" class="col-4 btn-primary">Mostrar</button>
+                <img id="figura" src="/public/assets/images/casamento4.jpg" style="width: 200px;">
+            </div>
+        </section>
+           
+        <section>
+            <p class="h4">Mudar o texto abaixo</p>
+            <p>$("elemento")<b>.html</b>("valor");</p>
+            <div class="row justify-content-between">
+                <p class="chefe">Chefe se aproximando: <button id="panico" class="col-6 btn-primary">Botão de pânico</button></p>
+                <p id="texto" class="h3">Vamos jogar video game durante o expediente</p>
+            </div>
+        </section>
+
+        <section class="area">
+            <p class="h4">Executar quando a tecla for pressionada</p>
+            <p>$("elemento")<b>.keypress</b>(function(){});</p>
+            <div class="row jjusify-content-between">
+                Digite um número de 1 a 10: <input type="text"  id="campo" style="margin-left: 300px ;">
+            </div>
+        </section>
+
+        <section class="area">
+            <p class="h4">Executar quando o formulário for enviado</p>
+            <p>$("formulario").<b>submit</b>(function(){});</p>
+            <p>$("formulario").<b>submit</b>(function(){});</p>
+            <p>window.<b>alert</b>("valor");</p>
+
+            <div class="row justify-content-between">
+                <form id="formulario">
+                    <input type="text" id="nome" class="seu_nome">
+                    <input type="tel" id="telefone" class="seu_telefone">
+                    <p class="h3"></p>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- JavaScript (Opcional) -->
+    <!-- jQuery primeiro, depois Popper.js, depois Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+section{
+    background-color: #cccccc; /* Cor de fundo cinza claro */
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 50px auto; /* Centraliza horizontalmente */
+    max-width: 700px; /* Define uma largura máxima */
+}
+
+#figura{
+    margin-top: 10px;
+    margin-left: 140px;
+}
+
+.chefe{
+    font-size: 14px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:rgb(0, 0, 0);
+}
+
+.h3{
+    margin: 10px 8px;
+}
+
+#formulario{
+    margin: 0 auto;
+}

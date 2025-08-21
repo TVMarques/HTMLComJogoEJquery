@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="index.css">
+
+    <!--##JQury: CDN Google-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script>
+        //verifica se a página ainda foi carregada
+        $(document).ready(function(){
+            $(".cor1").click(function(){
+                $(".parede").css("background-color", "moccasin");
+            });
+
+            $(".cor2").click(function(){
+                $(".parede").css("background-color", "#0099ff");
+            });
+
+            $(".cor3").click(function(){
+                $(".parede").css("background-color", "#909f55");
+            });
+
+            $(".cor4").click(function(){
+                $(".parede").css("background-color", "#645181");
+            });
+
+            $(".cor5").click(function(){
+                $(".parede").css("background-color", "#15262b");
+            });
+
+            $(".cor6").click(function(){
+                $(".parede").css("background-color", "#d36134");
+            });
+        });
+    </script>
+
+    <title>Arquitetura</title>
+</head>
+<body>
+    <header class="row fixed-top bg-light justify-content-center">
+        <div class="col-12">Arquitetura</div>
+    </header>
+    
+    <main role="main">
+
+        <section>
+            <div class="container">
+                <div class="row justify-content-center align-items-center">
+                    <div class="parede">
+                        <img src="/public/assets/images/sala3.png" alt="Ilustração de uma sala com uma janela ao fundo, um sofá, uma estante e parede branca">
+                    </div>
+                </div>
+            </div>
+            <p>Selecione uma cor para sua parede</p>
+            <div class="paleta row container justify-content-between">
+
+                <div class="cor1 col-2"></div>
+                <div class="cor2 col-2"></div>
+                <div class="cor3 col-2"></div>
+                <div class="cor4 col-2"></div>
+                <div class="cor5 col-2"></div>
+                <div class="cor6 col-2"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="alerta-mobile" class="row">
+        <p class="h3">Este layout foi projetado para mobile. Por favor, acesse do seu smartphone</p>
+    </div>
+
+
+    <!-- JavaScript (Opcional) -->
+    <!-- jQuery primeiro, depois Popper.js, depois Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+</body>
+</html>
